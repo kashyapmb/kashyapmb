@@ -282,7 +282,48 @@
 <rect class="veil" fill="#161b22" x="723" y="305.1" width="59" height="19" style="transform-origin:782px 320.1px;animation-name:clear84"/>
 <rect class="veil" fill="#161b22" x="789.5" y="305.1" width="21" height="19" style="transform-origin:810.5px 320.1px;animation-name:clear85"/>
 </g></g>
-<g class="runner"><g transform="scale(.116) translate(-451 46)"><g class="bounce"><defs>
+<!-- A happy studio cat nods when each brush stroke finishes. -->
+<style>
+.cat-head{transform-origin:53px 58px}
+.cat-tail{transform-origin:80px 75px}
+.cat-spark{transform-origin:101px 21px}
+@media (prefers-reduced-motion:no-preference){
+ .cat-seat{animation:scoot 516s ease-in-out infinite}
+ .cat-head{animation:approve 6s ease-in-out infinite}
+ .cat-tail{animation:sway 3s ease-in-out infinite}
+ .cat-spark{animation:twinkle 6s ease-in-out infinite}
+}
+@keyframes scoot{0%,100%{transform:translateX(0)}47.27907%{transform:translateX(0px)}47.62791%{transform:translateX(114px)}48.70930%{transform:translateX(114px)}49.06977%{transform:translateX(0px)}71.69767%{transform:translateX(0px)}72.04651%{transform:translateX(114px)}73.12791%{transform:translateX(114px)}73.48837%{transform:translateX(0px)}75.18605%{transform:translateX(0px)}75.53488%{transform:translateX(114px)}76.61628%{transform:translateX(114px)}76.97674%{transform:translateX(0px)}}
+@keyframes approve{0%,60%,86%,100%{transform:rotate(-4deg)}65%{transform:translateY(-2px) rotate(-6deg)}70%{transform:translateY(4px) rotate(4deg)}76%{transform:translateY(-1px) rotate(-3deg)}}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(11deg)}}
+@keyframes twinkle{0%,64%,89%,100%{opacity:0;transform:scale(.3)}71%{opacity:1;transform:scale(1.15)}79%{opacity:1;transform:scale(.9)}}
+</style>
+<g transform="translate(117 482)"><g class="cat-seat">
+<ellipse cx="60" cy="93" rx="54" ry="5" fill="#0c1016"/>
+<g stroke="#0a0c12" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g class="cat-tail" fill="none">
+<path d="M75 79Q113 87 108 57Q106 43 97 48" stroke-width="19"/>
+<path d="M75 79Q113 87 108 57Q106 43 97 48" stroke="#f18b39" stroke-width="12"/>
+<path d="M108 60Q107 44 97 48" stroke="#ffe0ac" stroke-width="12"/>
+</g>
+<path d="M34 47Q19 60 22 79Q22 93 48 92H77Q99 92 88 71Q82 51 65 50Z" fill="#eb8132"/>
+<ellipse cx="56" cy="75" rx="20" ry="16" stroke="none" fill="#ffe1af"/>
+<path d="M29 88Q29 76 41 79Q50 80 49 91Q36 95 29 88ZM59 91Q56 79 67 79Q78 77 79 90Q70 95 59 91Z" fill="#ffe4bd"/>
+<path d="M30 56Q51 72 77 56L71 67L55 74Q40 72 30 56" fill="#354054"/>
+<circle cx="55" cy="70" r="4" fill="#ffbe54" stroke-width="2"/>
+<g class="cat-head">
+<path d="M16 33Q12 18 18 7Q23 3 39 17Q51 13 65 17Q80 2 85 8Q90 19 86 33C99 58 76 65 54 65S3 59 16 33Z" fill="#ffa447"/>
+<path d="M21 25L21 13L32 21M73 21L82 13L82 25" stroke="none" fill="#b84e38"/>
+<path d="M44 17L46 23M53 16V25M62 18L60 23" stroke="#d66a24" stroke-width="4"/>
+<path d="M20 49Q32 37 45 45Q54 41 62 45Q78 37 85 49Q81 62 53 63Q28 62 20 49" stroke="none" fill="#ffe6c1"/>
+<path d="M29 39Q35 30 42 39M63 39Q70 30 76 39" fill="none" stroke="#42241e" stroke-width="3.7"/>
+<path d="M49 43H57L53 47Z" fill="#42241e" stroke="#42241e" stroke-width="1.5"/>
+<path d="M43 49Q47 55 53 47Q59 55 64 49" fill="none" stroke="#42241e" stroke-width="2.6"/>
+<path d="M23 45l7 1M76 46l6-1" stroke="#ff9174" stroke-width="4"/>
+<path d="M17 46L7 44M18 51L8 54M87 46L96 43M86 51L96 53" stroke="#ffc180" stroke-width="1.8"/>
+</g></g>
+<g class="cat-spark" fill="#ffbc5c"><path d="M101 8Q102 19 110 20Q102 21 101 32Q100 21 92 20Q100 19 101 8"/><path d="M112 2Q113 9 118 9Q113 10 112 16Q111 10 106 9Q111 9 112 2"/></g>
+</g></g><g class="runner"><g transform="scale(.116) translate(-451 46)"><g class="bounce"><defs>
 <linearGradient id="skin" x2=".3" y2="1"><stop stop-color="#ffce96"/><stop offset="1" stop-color="#d78355"/></linearGradient>
 <linearGradient id="ink" x2=".2" y2="1"><stop stop-color="#343644"/><stop offset=".65" stop-color="#151722"/><stop offset="1" stop-color="#0b0c14"/></linearGradient>
 <linearGradient id="orange" x2=".1" y2="1"><stop stop-color="#ffbd58"/><stop offset="1" stop-color="#fa5b22"/></linearGradient>
