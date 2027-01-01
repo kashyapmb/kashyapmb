@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="952" height="596" viewBox="0 0 952 596" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 596" role="img" aria-labelledby="title">
 <title id="title">Kashyap Bavadiya | Web developer and competitive programmer in Germany</title>
 <rect width="952" height="596" rx="14" fill="#161b22"/>
 <style>
@@ -361,4 +361,14 @@
 <path d="M-17 3Q-7 6 1 5" stroke="#ffd582" stroke-linecap="round" fill="none"/>
 <g class="splashes" fill="#ffab46" stroke="none">
 <ellipse cx="9" cy="-8" rx="2" ry="3"/><circle cx="-4" cy="-5" r="2"/><circle cx="16" cy="-3" r="1.6"/>
-</g></g></svg>
+</g></g><view id="row-bio" viewBox="0 0 952 285"/>
+<view id="row-servify" viewBox="0 285 952 20"/>
+<view id="row-chess" viewBox="0 305 952 20"/>
+<view id="row-cses" viewBox="0 325 952 20"/>
+<view id="row-online" viewBox="0 345 952 38"/>
+<view id="row-linkedin" viewBox="0 383 952 20"/>
+<view id="row-codeforces" viewBox="0 403 952 20"/>
+<view id="row-codechef" viewBox="0 423 952 20"/>
+<view id="row-leetcode" viewBox="0 443 952 20"/>
+<view id="row-stats" viewBox="0 463 952 133"/>
+</svg>
