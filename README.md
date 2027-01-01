@@ -1,4 +1,4 @@
-<img src="./profile-painter.svg" width="100%" alt="Kashyap Bavadiya, a web developer and competitive programmer in Germany. I build web apps with React and Node.js and solve programming problems in C++.">
+<img src="./profile-painter.svg?v=2" width="100%" alt="Kashyap Bavadiya, a web developer and competitive programmer in Germany. I build web apps with React and Node.js and solve programming problems in C++.">
 
 <p align="center">
   <a href="https://github.com/kashyapmb/f-servify">Servify</a> ·
